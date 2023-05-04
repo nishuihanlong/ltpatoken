@@ -1,0 +1,19 @@
+{
+    "name": "nishuihanlong/ltpatoken",
+    "description": "domino sso,generate or parse ltpatoken generate.",
+    "type": "composer-plugin",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Nishuihanlong\\Ltpatoken\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "nishuihanlong",
+            "email": "crastalsxq@qq.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
