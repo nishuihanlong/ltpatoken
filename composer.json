@@ -1,6 +1,6 @@
 {
     "name": "nishuihanlong/ltpatoken",
-    "description": "domino sso,generate or parse ltpatoken generate.",
+    "description": "domino sso,generate or parse ltpatoken.",
     "type": "composer-plugin",
     "license": "MIT",
     "autoload": {
