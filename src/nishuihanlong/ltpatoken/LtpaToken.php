@@ -1,5 +1,5 @@
 <?php
-namespace Nishuihanlong;
+namespace nishuihanlong\ltpatoken;
 date_default_timezone_set("Asia/Shanghai");
 
 /**
