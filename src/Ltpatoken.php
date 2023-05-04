@@ -1,12 +1,12 @@
 <?php
-namespace nishuihanlong\ltpatoken;
+namespace Nishuihanlong\Ltpatoken;
 date_default_timezone_set("Asia/Shanghai");
 
 /**
- * $token=LtpaToken::genToken($secretKey);
- * $loginName=LtpaToken::getToken($cookie);
+ * $token=Ltpatoken::genToken($secretKey);
+ * $loginName=Ltpatoken::getToken($cookie);
  */
-class LtpaToken
+class Ltpatoken
 {
     /**
      * @param string $key
