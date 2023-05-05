@@ -23,7 +23,7 @@ SHA-1 hash：SHA-1校验和（长度20）
 
 如下图：
 
-![SHA1校验和](https://gitee.com/nishuihanlong/ltpatoken/raw/master/src/image/%E5%9B%BE%E7%89%871.png)
+![SHA1校验和](https://s3.bmp.ovh/imgs/2023/05/05/5ebd8448090abcaf.png)
 
 上面的SHA-1校验和，又是由前面所说的密钥和其余的Token资料合并而成，合成公式如下：
 
@@ -33,7 +33,7 @@ SHA-1 hash：SHA-1校验和（长度20）
 shared secret:  共享密钥，即KK控制台SSO中配置的秘钥，使用时需要先经过Base64解码，再参与计算。  
 
 校验和的计算规则如下图：  
-![Token](https://gitee.com/nishuihanlong/ltpatoken/raw/master/src/image/%E5%9B%BE%E7%89%872.png)
+![Token](https://s3.bmp.ovh/imgs/2023/05/05/bc8ea33b4aa281c4.png)
 
 所以，如果有人篡改了Token，那校验和就与修改后的Token匹配不上了，这样Token一旦生成，有人想要修改它的信息，比如改成别的用户名，是不可能的。  
 

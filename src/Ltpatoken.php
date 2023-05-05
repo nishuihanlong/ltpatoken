@@ -1,6 +1,10 @@
 <?php
+/**
+ * ltpatoken生成与解析类
+ * @author nishuihanlong <crastalsxq@qq.com>
+ */
 namespace Nishuihanlong;
-date_default_timezone_set("Asia/Shanghai");
+
 
 /**
  * $ltpatoken = new Ltpatoken();
