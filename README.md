@@ -41,3 +41,14 @@ shared secret:  共享密钥，即KK控制台SSO中配置的秘钥，使用时�
 1.token是否被篡改  
 2.token是否已经过期  
 3.从token中获取用户登录名  
+
+## 用法 
+```
+use Nishuihanlong\Ltpatoken;
+
+$ltpatoken = new Ltpatoken();
+//$secretKey为密钥
+$token = $ltpatoken->genToken($secretKey);
+//$cookie为获取到的cookie
+$loginName = $ltpatoken->parseToken($cookie);
+```

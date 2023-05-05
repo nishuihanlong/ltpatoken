@@ -3,8 +3,9 @@ namespace Nishuihanlong;
 date_default_timezone_set("Asia/Shanghai");
 
 /**
- * $token=Ltpatoken::genToken($secretKey);
- * $loginName=Ltpatoken::getToken($cookie);
+ * $ltpatoken = new Ltpatoken();
+ * $token=$ltpatoken->genToken($secretKey);
+ * $loginName=$ltpatoken->getToken($cookie);
  */
 class Ltpatoken
 {
@@ -58,7 +59,7 @@ class Ltpatoken
      * @param string $token 获取的token值
      * @return string 返回登陆用户名
      */
-    public function getToken(string $key,string $token): string
+    public function parseToken(string $key,string $token): string
     {
         $result=["code"=>0,"result"=>""];
         $tokenBytes=$this->getBytes(base64_decode($token));
