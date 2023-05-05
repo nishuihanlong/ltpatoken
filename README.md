@@ -23,7 +23,7 @@ SHA-1 hash：SHA-1校验和（长度20）
 
 如下图：
 
-![Alt text](image/图片1.png)
+![SHA1校验和](src/image/图片1.png)
 
 上面的SHA-1校验和，又是由前面所说的密钥和其余的Token资料合并而成，合成公式如下：
 
@@ -33,7 +33,7 @@ SHA-1 hash：SHA-1校验和（长度20）
 shared secret:  共享密钥，即KK控制台SSO中配置的秘钥，使用时需要先经过Base64解码，再参与计算。  
 
 校验和的计算规则如下图：  
-![Alt text](image/图片2.png)
+![Token](src/image/图片2.png)
 
 所以，如果有人篡改了Token，那校验和就与修改后的Token匹配不上了，这样Token一旦生成，有人想要修改它的信息，比如改成别的用户名，是不可能的。  
 

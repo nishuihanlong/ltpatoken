@@ -2,6 +2,9 @@
     "name": "nishuihanlong/ltpatoken",
     "description": "domino sso,generate or parse ltpatoken.",
     "type": "library",
+    "require": {
+        "php": "8.1"
+    },
     "license": "MIT",
     "autoload": {
         "psr-4": {
@@ -14,6 +17,5 @@
             "email": "crastalsxq@qq.com"
         }
     ],
-    "minimum-stability": "dev",
-    "require": {}
+    "minimum-stability": "dev"
 }
