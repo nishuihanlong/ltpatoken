@@ -30,7 +30,7 @@ SHA-1 hash：SHA-1校验和（长度20）
 [SHA-1 hash] = SHA-1([header][creation time][expiration time][username][shared secret])  
 
 解释：  
-shared secret:  共享密钥，即KK控制台SSO中配置的秘钥，使用时需要先经过Base64解码，再参与计算。  
+shared secret:  共享密钥，使用时需要先经过Base64解码，再参与计算。  
 
 校验和的计算规则如下图：  
 ![Token](https://s3.bmp.ovh/imgs/2023/05/05/bc8ea33b4aa281c4.png)
@@ -50,5 +50,5 @@ $ltpatoken = new Ltpatoken();
 //$secretKey为密钥
 $token = $ltpatoken->genToken($secretKey);
 //$cookie为获取到的cookie
-$loginName = $ltpatoken->parseToken($cookie);
+$userName = $ltpatoken->parseToken($cookie);
 ```
